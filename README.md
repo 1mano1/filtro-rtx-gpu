@@ -4,6 +4,9 @@ Filtro de posprocesamiento estilo "RTX" (bloom, mapeo tonal, contraste, saturaci
 
 Proyecto de la materia **Programación Paralela**.
 
+**Autores:** Imanol Rodríguez · Evelyn Pulido · Julian Puente · Cristian Figueroa · Diego Verdu<br>
+**Profesor:** Arturo García Nevares · Noviembre 2026
+
 ![Demo en tiempo real: original contra filtrado](reporte/capturas/demo_1.png)
 
 ## Resultados
