@@ -1,0 +1,19 @@
+{
+  "fps": 24,
+  "frames": 984,
+  "duration_seconds": 41.0,
+  "climb_end": 673,
+  "stand_end": 733,
+  "dance_start": 751,
+  "crawl_period": 56.0,
+  "dance_period": 77.5999984741211,
+  "climb_cycles": 12,
+  "summit": [
+    -0.16148315370082855,
+    0.7761808037757874,
+    11.924266815185547
+  ],
+  "climb_distance": 13.685835292184448,
+  "bone_count": 52,
+  "packed_images": 7
+}

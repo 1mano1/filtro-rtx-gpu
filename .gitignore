@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Modelos 3D y escenas (pesados, no se versionan)
+assets/
+*.blend
+*.blend1
+*.glb
+*.fbx
+
+# Resultados generados
+output/*
+!output/scene_info.json
+reporte/salida/
+*.mp4
+*.docx
+
+# Sistema
+.DS_Store
+Thumbs.db

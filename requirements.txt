@@ -1,0 +1,16 @@
+cupy-cuda13x==14.2.0
+ipykernel==7.4.0
+matplotlib==3.11.2
+matplotlib-inline==0.2.2
+numpy==2.5.5
+nvidia-cublas==13.10.0.20
+nvidia-cuda-nvrtc==13.5.37
+nvidia-cuda-runtime==13.5.37
+nvidia-cufft==12.5.0.14
+nvidia-curand==10.4.5.25
+nvidia-cusolver==12.4.1.2
+nvidia-cusparse==12.9.4.2
+nvidia-nvjitlink==13.5.37
+opencv-python==5.1.0.95
+pillow==13.0.0
+playwright==1.65.2
